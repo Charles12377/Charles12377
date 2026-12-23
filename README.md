@@ -32,10 +32,15 @@
 ## 📌 Featured Projects
 
 | 项目 | 说明 | 技术栈 |
-|---|---|---|
-| [rag-pgvector](https://github.com/Charles12377/rag-pgvector) | 本地文档知识库问答，幂等入库 + 余弦 Top-K 召回 + 引用溯源 | PostgreSQL · pgvector · Python |
-| [python-practice](https://github.com/Charles12377/python-practice) | Python 与 Django 练习集合（博客、learning_log） | Django · Python |
-| [sql-practice](https://github.com/Charles12377/sql-practice) | SQL 基础到进阶练习与笔记 | MySQL |
+|:---|:---|:---|
+| [rag-pgvector](https://github.com/Charles12377/rag-pgvector) | 本地文档知识库问答：PDF 解析入库、向量检索 Top-K 召回、引用溯源与无命中拒答 | PostgreSQL · pgvector · Python |
+| [fastapi-pdf-extract](https://github.com/Charles12377/fastapi-pdf-extract) | PDF 文本提取服务，为 RAG 做数据预处理，含文件上传、异常处理与接口文档 | FastAPI · Python |
+| [sql_senior](https://github.com/Charles12377/sql_senior) | 数据库进阶实践：索引与执行计划调优、事务与锁、主从复制、触发器 | PostgreSQL · PLpgSQL |
+| [python-practice](https://github.com/Charles12377/python-practice) | Django 实战：learning_log 学习笔记（多用户与权限隔离）、blog 博客 | Django · Python |
+| [python_senior](https://github.com/Charles12377/python_senior) | Python 进阶专题：面向对象、装饰器、并发与常用标准库 | Python |
+| [pandaspractice](https://github.com/Charles12377/pandaspractice) | Pandas 数据分析练习：Titanic 数据集清洗、切片与统计 | Pandas · Jupyter |
+| [sql_practice](https://github.com/Charles12377/sql_practice) | 《SQL 必知必会》配套练习与查询笔记 | MySQL |
+
 
 ## 📊 GitHub Stats
 
